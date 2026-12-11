@@ -1,0 +1,53 @@
+{
+  "appVersion": "1.0.0",
+  "categories": [
+    {
+      "id": "restauracion",
+      "name": "Restauración",
+      "subtitle": "Cafeterías, restaurantes y pedidos",
+      "file": "data/restauracion.json",
+      "icon": "utensils",
+      "color": "#FF9500"
+    },
+    {
+      "id": "alojamiento",
+      "name": "Alojamiento",
+      "subtitle": "Hoteles, check-in e incidencias",
+      "file": "data/alojamiento.json",
+      "icon": "bed-double",
+      "color": "#5856D6"
+    },
+    {
+      "id": "comercio",
+      "name": "Comercio",
+      "subtitle": "Tiendas 24h (GS25/CU), ropa y compras",
+      "file": "data/comercio.json",
+      "icon": "shopping-bag",
+      "color": "#FF2D55"
+    },
+    {
+      "id": "servicios",
+      "name": "Servicios",
+      "subtitle": "Banco, farmacia, hospital y transporte",
+      "file": "data/servicios.json",
+      "icon": "building-2",
+      "color": "#007AFF"
+    },
+    {
+      "id": "trabajo",
+      "name": "Trabajo",
+      "subtitle": "Entrevistas, oficina y compañeros",
+      "file": "data/trabajo.json",
+      "icon": "briefcase",
+      "color": "#34C759"
+    },
+    {
+      "id": "conversacion",
+      "name": "Conversación",
+      "subtitle": "Vida cotidiana, amigos, planes y clima",
+      "file": "data/conversacion.json",
+      "icon": "message-circle",
+      "color": "#AF52DE"
+    }
+  ]
+}

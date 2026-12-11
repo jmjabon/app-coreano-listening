@@ -1,0 +1,19 @@
+{
+  "name": "KikuHanguk · Listening en Coreano",
+  "short_name": "KikuHanguk",
+  "description": "PWA de comprensión auditiva en coreano optimizada para iOS y iPadOS.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F2F2F7",
+  "theme_color": "#F2F2F7",
+  "icons": [
+    {
+      "src": "./media/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

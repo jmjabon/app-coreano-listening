@@ -1,0 +1,92 @@
+[
+  {
+    "id": "conv_restauracion_001",
+    "category": "Restauración",
+    "subcategory": "Cafetería",
+    "title": "Pidiendo un café para llevar",
+    "difficulty": "TOPIK 1",
+    "audioUrl": "media/cafe1.mp3",
+    "dialogue": [
+      {
+        "speaker": "Empleado",
+        "pitch": 0.9,
+        "text": "어서 오세요. 주문하시겠어요?",
+        "html": "<ruby>어서<rt>eoseo</rt></ruby> <ruby>오세요<rt>oseyo</rt></ruby>. <ruby>주문하시겠어요<rt>jumunhasigesseoyo</rt></ruby>?",
+        "translation": "Bienvenido. ¿Va a pedir?"
+      },
+      {
+        "speaker": "Cliente",
+        "pitch": 1.15,
+        "text": "네, 아이스 아메리카노 한 잔 주세요.",
+        "html": "<ruby>네<rt>ne</rt></ruby>, <ruby>아이스<rt>aiseu</rt></ruby> <ruby>아메리카노<rt>amerikano</rt></ruby> <ruby>한<rt>han</rt></ruby> <ruby>잔<rt>jan</rt></ruby> <ruby>주세요<rt>juseyo</rt></ruby>.",
+        "translation": "Sí, un café americano con hielo, por favor."
+      },
+      {
+        "speaker": "Empleado",
+        "pitch": 0.9,
+        "text": "여기서 드세요, 아니면 가지고 가세요?",
+        "html": "<ruby>여기서<rt>yeogiseo</rt></ruby> <ruby>드세요<rt>deuseyo</rt></ruby>, <ruby>아니면<rt>animyeon</rt></ruby> <ruby>가지고<rt>gajigo</rt></ruby> <ruby>가세요<rt>gaseyo</rt></ruby>?",
+        "translation": "¿Lo toma aquí o se lo lleva?"
+      },
+      {
+        "speaker": "Cliente",
+        "pitch": 1.15,
+        "text": "가지고 갈게요. 그리고 치즈케이크 하나도 주세요.",
+        "html": "<ruby>가지고<rt>gajigo</rt></ruby> <ruby>갈게요<rt>galgeyo</rt></ruby>. <ruby>그리고<rt>geurigo</rt></ruby> <ruby>치즈케이크<rt>chijeukeikeu</rt></ruby> <ruby>하나도<rt>hanado</rt></ruby> <ruby>주세요<rt>juseyo</rt></ruby>.",
+        "translation": "Me lo llevo. Y póngame también una tarta de queso, por favor."
+      },
+      {
+        "speaker": "Empleado",
+        "pitch": 0.9,
+        "text": "네, 모두 구천 원입니다. 카드로 결제하시겠어요?",
+        "html": "<ruby>네<rt>ne</rt></ruby>, <ruby>모두<rt>modu</rt></ruby> <ruby>구천<rt>gucheon</rt></ruby> <ruby>원입니다<rt>wonimnida</rt></ruby>. <ruby>카드로<rt>kadeuro</rt></ruby> <ruby>결제하시겠어요<rt>gyeoljehasigesseoyo</rt></ruby>?",
+        "translation": "Sí, son 9.000 wones en total. ¿Va a pagar con tarjeta?"
+      },
+      {
+        "speaker": "Cliente",
+        "pitch": 1.15,
+        "text": "네, 여기 있습니다. 감사합니다.",
+        "html": "<ruby>네<rt>ne</rt></ruby>, <ruby>여기<rt>yeogi</rt></ruby> <ruby>있습니다<rt>isseumnida</rt></ruby>. <ruby>감사합니다<rt>gamsahamnida</rt></ruby>.",
+        "translation": "Sí, aquí tiene. Muchas gracias."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1_cafe1",
+        "question": "¿Qué bebida pide el cliente?",
+        "options": [
+          "Un café con leche caliente",
+          "Un café americano con hielo",
+          "Dos cafés americanos con hielo",
+          "Un té verde frío"
+        ],
+        "correctIndex": 1,
+        "explanation": "El cliente dice «아이스 아메리카노 한 잔 주세요» (Un café americano con hielo, por favor). «한 잔» indica una taza/vaso."
+      },
+      {
+        "id": "q2_cafe1",
+        "question": "¿Dónde va a consumir su pedido y qué añade además del café?",
+        "options": [
+          "Lo toma en la cafetería y añade un sándwich",
+          "Se lo lleva y no pide nada más",
+          "Se lo lleva y añade una tarta de queso",
+          "Lo toma en la cafetería y añade una tarta de queso"
+        ],
+        "correctIndex": 2,
+        "explanation": "Responde «가지고 갈게요» (Me lo llevo) y añade «치즈케이크 하나도 주세요» (También deme una tarta de queso, por favor)."
+      },
+      {
+        "id": "q3_cafe1",
+        "question": "¿Cuánto cuesta el pedido en total y cómo paga el cliente?",
+        "options": [
+          "9.000 wones, con tarjeta",
+          "9.000 wones, en efectivo",
+          "5.000 wones, con tarjeta",
+          "19.000 wones, con tarjeta"
+        ],
+        "correctIndex": 0,
+        "explanation": "El empleado indica «모두 구천 원입니다» (En total son 9.000 wones) y pregunta «카드로 결제하시겠어요?» (¿Pagará con tarjeta?), a lo que el cliente confirma con «네»."
+      }
+    ]
+  }
+]
